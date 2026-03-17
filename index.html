@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Jugadores del Madrid</h1>
+    <ol id="lista-jugadores">
+
+    </ol>
+
+
+    <script>
+        let Jugadores = ["Mbappé","Raul","Butrageño","Casillas","Zidane"]
+        let nuevoJugador = prompt ("Nombre del Fichaje");
+        Jugadores.push(nuevoJugador);
+        for (let i = 0; i<Jugadores.length;i=i+1){
+            miLi = document.createElement("li");
+            if ( Jugadores[i]=="Raúl") {
+                miLi.setAttribute("style","color:red")
+            }
+        
+            miLi.innerHTML = Jugadores[i];
+            document.getElementById("lista-jugadores").appendChild(miLi);
+        }
+    </script>
+</body>
+</html>
